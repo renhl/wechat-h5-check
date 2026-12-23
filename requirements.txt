@@ -1,0 +1,4 @@
+Appium-Python-Client>=5.2,<6
+selenium>=4.39,<5
+openpyxl>=3.1,<4
+requests>=2.32,<3
